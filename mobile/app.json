@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "PMClothing",
+    "slug": "PMClothing-shop",
+    "scheme": "PMClothing",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-notifications"
+    ],
+    "android": {
+      "package": "lk.PMClothing.shop"
+    },
+    "ios": {
+      "bundleIdentifier": "lk.PMClothing.shop"
+    }
+  }
+}
